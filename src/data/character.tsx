@@ -38,7 +38,7 @@ export const characterDB: Character[] = [
   {id: 25, name_kor:"닌자", name: 'ninja', tier: "S", image: `${import.meta.env.BASE_URL}img/hunter/25_ninja.png`, tags: ["멀티샷(2각)", "1차 각성 체감↑", "2차 각성 체감↑"],},
   {id: 26, name_kor:"엔지", name: 'engineer', tier: "B", image: `${import.meta.env.BASE_URL}img/hunter/26_engineer.png`, tags: ["멀티샷", "반사", "서폿", "1차 각성 체감↑"],},
   {id: 27, name_kor:"해머", name: 'hammerdin', tier: "C", image: `${import.meta.env.BASE_URL}img/hunter/27_hammerdin.png`, tags: [],},
-  {id: 28, name_kor:"렌더멘", name: 'renderman', tier: "C", image: `${import.meta.env.BASE_URL}img/hunter/28_renderman.png`, tags: ["2차 각성 체감↑"],},
+  {id: 28, name_kor:"렌더맨", name: 'renderman', tier: "C", image: `${import.meta.env.BASE_URL}img/hunter/28_renderman.png`, tags: ["1차 각성 체감↑"],},
   {id: 29, name_kor:"팬텀", name: 'phantom', tier: "B", image: `${import.meta.env.BASE_URL}img/hunter/29_phantom.png`, tags: ["1차 각성 체감↑"],},
   {id: 30, name_kor:"젠틀", name: 'gentleman', tier: "A", image: `${import.meta.env.BASE_URL}img/hunter/30_gentleman.png`, tags: ["1차 각성 체감↑"],},
   {id: 31, name_kor:"블라드", name: 'vlad', tier: "C", image: `${import.meta.env.BASE_URL}img/hunter/31_vlad.png`, tags: [],},
